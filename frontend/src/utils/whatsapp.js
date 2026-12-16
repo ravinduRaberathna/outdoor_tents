@@ -3,7 +3,7 @@
  */
 export function normalizeWhatsAppNumber(raw) {
   const digits = String(raw || '').replace(/\D/g, '');
-  if (!digits) return '94787657034';
+  if (!digits) return '94771234567';
   if (digits.startsWith('0') && digits.length === 10) {
     return `94${digits.slice(1)}`;
   }
@@ -26,8 +26,8 @@ export function formatPrice(amount, currencySymbol = '$') {
  * Builds a WhatsApp link with a pre-filled inquiry message for a specific product or general contact.
  */
 export function buildWhatsAppUrl({
-  whatsappNumber = '94787657034',
-  brandName = 'SPARK AIR',
+  whatsappNumber = '94771234567',
+  brandName = 'KovaAir',
   currencySymbol = '$',
   product = null,
   customMessage = '',
@@ -66,8 +66,8 @@ export function buildWhatsAppUrl({
  * Builds a WhatsApp confirmation message for an order placed on the site.
  */
 export function buildOrderWhatsAppUrl({
-  whatsappNumber = '94787657034',
-  brandName = 'SPARK AIR',
+  whatsappNumber = '94771234567',
+  brandName = 'KovaAir',
   currencySymbol = '$',
   order,
 }) {

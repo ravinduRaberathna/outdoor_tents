@@ -51,7 +51,7 @@ router.post('/', protect, async (req, res, next) => {
       return res.status(400).json({ message: 'Your order has no items.' });
     }
 
-    const allowedMethods = ['bank_transfer', 'whatsapp_later', 'cod'];
+    const allowedMethods = ['bank_transfer', 'cod'];
     const method = allowedMethods.includes(paymentMethod) ? paymentMethod : 'bank_transfer';
 
     const slipUrl = paymentSlip?.url ? String(paymentSlip.url).trim() : '';
@@ -60,7 +60,7 @@ router.post('/', protect, async (req, res, next) => {
     if (method === 'bank_transfer' && !slipUrl) {
       return res.status(400).json({
         message:
-          'Please upload your bank transfer slip, or select "Send Slip Later on WhatsApp" / "Cash on Delivery".',
+          'Please upload your bank transfer slip, or select "Cash on Delivery".',
       });
     }
 
@@ -151,7 +151,7 @@ router.get('/my', protect, async (req, res, next) => {
   }
 });
 
-// GET /api/orders/track?orderNumber=SA-1001&phone=0787657034 (public guest tracker)
+// GET /api/orders/track?orderNumber=SA-1001&phone=0771234567 (public guest tracker)
 router.get('/track', async (req, res, next) => {
   try {
     const orderNumber = String(req.query.orderNumber || '').trim().toUpperCase();

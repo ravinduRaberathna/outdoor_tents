@@ -40,7 +40,7 @@ export default function CustomerLoginPage() {
         <div className="rounded-3xl border border-stone-200 bg-white p-8 shadow-sm">
           <span className="font-script text-3xl font-bold text-blaze-500">Welcome Back</span>
           <h1 className="font-display text-2xl font-black text-espresso-900 uppercase">
-            Sign In to {settings.brandName || 'SPARK AIR'}
+            Sign In to {settings.brandName || 'KovaAir'}
           </h1>
           <p className="mt-1 text-xs text-stone-600">
             Sign in to place orders, upload payment slips, and track your shipments.

@@ -290,7 +290,7 @@ export default function ProductDetailPage() {
                 </span>
                 <span className="inline-flex items-center gap-1 font-bold text-espresso-900">
                   <Phone className="h-3.5 w-3.5" />
-                  {settings.displayPhone || '078 765 7034'}
+                  {settings.displayPhone || '077 123 4567'}
                 </span>
               </div>
             </div>

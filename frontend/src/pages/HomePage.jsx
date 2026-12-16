@@ -185,7 +185,7 @@ export default function HomePage() {
               <Link to="/admin" className="font-bold text-blaze-500 underline">
                 Admin Panel
               </Link>{' '}
-              to add products or load the sample SPARK AIR catalog.
+              to add products or load the sample KovaAir catalog.
             </div>
           ) : (
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -218,7 +218,7 @@ export default function HomePage() {
               <div className="relative w-64 rotate-2 overflow-hidden rounded-2xl border-4 border-white bg-stone-100 shadow-xl transition duration-500 hover:rotate-0 sm:w-72">
                 <img
                   src="https://images.unsplash.com/photo-1537905569824-f89f14cceb68?auto=format&fit=crop&w=800&q=80"
-                  alt="SPARK AIR camping adventure"
+                  alt="KovaAir camping adventure"
                   className="aspect-square w-full object-cover"
                 />
               </div>
@@ -432,7 +432,7 @@ export default function HomePage() {
       <section className="relative bg-white pt-14">
         <Reveal className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
           <span className="font-script text-3xl font-bold text-blaze-500 sm:text-4xl">
-            {settings.brandName || 'Spark Air'}&apos;s
+            {settings.brandName || 'KovaAir'}&apos;s
           </span>
           <h2 className="-mt-2 font-display text-5xl leading-none font-black tracking-tight text-stone-200 uppercase select-none sm:text-8xl lg:text-[9rem]">
             EXPERIENCE
@@ -461,7 +461,7 @@ export default function HomePage() {
               className="mt-3 inline-flex items-center gap-2 rounded-md bg-[#25D366] px-6 py-3 text-xs font-extrabold tracking-wider text-white uppercase shadow-lg transition hover:bg-[#1ebe5d]"
             >
               <WhatsAppIcon className="h-4 w-4" variant="mono" />
-              Chat With Owner on WhatsApp ({settings.displayPhone || '078 765 7034'})
+              Chat With Owner on WhatsApp ({settings.displayPhone || '077 123 4567'})
             </a>
           </Reveal>
         </div>

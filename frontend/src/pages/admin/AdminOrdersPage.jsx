@@ -285,7 +285,7 @@ export default function AdminOrdersPage() {
                     href={`https://wa.me/${normalizeWhatsAppNumber(
                       selectedOrder.customer?.phone
                     )}?text=${encodeURIComponent(
-                      `Hello ${selectedOrder.customer?.name}, regarding your SPARK AIR order ${selectedOrder.orderNumber}...`
+                      `Hello ${selectedOrder.customer?.name}, regarding your ${settings.brandName || 'KovaAir'} order ${selectedOrder.orderNumber}...`
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"

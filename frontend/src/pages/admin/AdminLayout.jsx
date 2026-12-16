@@ -70,7 +70,7 @@ export default function AdminLayout() {
             </div>
             <div>
               <span className="block font-display text-base font-extrabold tracking-wide">
-                {settings.brandName || 'SPARK AIR'}
+                {settings.brandName || 'KovaAir'}
               </span>
               <span className="block text-[10px] tracking-wider text-stone-400 uppercase">
                 Admin Console

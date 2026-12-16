@@ -4,7 +4,7 @@ const Category = require('../models/Category');
 const Product = require('../models/Product');
 
 /**
- * Ensures an admin user and default SPARK AIR site settings exist in MongoDB.
+ * Ensures an admin user and default KovaAir site settings exist in MongoDB.
  * Safe to run multiple times (idempotent).
  */
 async function ensureAdminAndSettings() {
@@ -12,7 +12,7 @@ async function ensureAdminAndSettings() {
   if (userCount === 0) {
     const email = (process.env.ADMIN_EMAIL || 'admin@sparkair.com').toLowerCase().trim();
     const password = process.env.ADMIN_PASSWORD || 'SparkAir@2026';
-    const name = process.env.ADMIN_NAME || 'Spark Air Admin';
+    const name = process.env.ADMIN_NAME || 'KovaAir Admin';
     const passwordHash = await User.hashPassword(password);
     await User.create({ name, email, passwordHash, role: 'admin' });
   }
@@ -21,18 +21,18 @@ async function ensureAdminAndSettings() {
   if (!settings) {
     settings = await SiteSettings.create({
       key: 'default',
-      brandName: 'SPARK AIR',
+      brandName: 'KovaAir',
       tagline: 'Premium Inflatable Camping Brand • Luxury Air Tents & Outdoor Living',
       currencySymbol: '$',
-      whatsappNumber: '94787657034',
-      displayPhone: '078 765 7034',
+      whatsappNumber: '94771234567',
+      displayPhone: '077 123 4567',
     });
   }
   return settings;
 }
 
 /**
- * Seeds initial categories and sample SPARK AIR products if database has no categories/products.
+ * Seeds initial categories and sample KovaAir products if database has no categories/products.
  */
 async function seedSampleCatalog() {
   const existingCategories = await Category.countDocuments();
@@ -81,8 +81,8 @@ async function seedSampleCatalog() {
 
   await Product.insertMany([
     {
-      name: 'SPARK AIR Villa 6.3 Glamping Air Tent',
-      slug: 'spark-air-villa-63-glamping-air-tent',
+      name: 'KovaAir Villa 6.3 Glamping Air Tent',
+      slug: 'kovaair-villa-63-glamping-air-tent',
       category: catMap['inflatable-air-tents'],
       price: 690,
       compareAtPrice: 780,
@@ -92,7 +92,7 @@ async function seedSampleCatalog() {
       shortDescription:
         'Spacious 4–6 person house-style inflatable cotton-canvas air tent with panoramic mesh windows.',
       description:
-        'Built for effortless luxury camping. The SPARK AIR Villa 6.3 sets up in under 5 minutes with a single inflation valve and reinforced TPU air beams. Features waterproof 3000mm Oxford & TC cotton blend fabric, panoramic skylight, bug-proof mesh doors, and stove jack compatibility.',
+        'Built for effortless luxury camping. The KovaAir Villa 6.3 sets up in under 5 minutes with a single inflation valve and reinforced TPU air beams. Features waterproof 3000mm Oxford & TC cotton blend fabric, panoramic skylight, bug-proof mesh doors, and stove jack compatibility.',
       images: [
         {
           url: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80',
@@ -111,8 +111,8 @@ async function seedSampleCatalog() {
       ],
     },
     {
-      name: 'SPARK AIR Stealth Black Panoramic Air Tent',
-      slug: 'spark-air-stealth-black-panoramic-air-tent',
+      name: 'KovaAir Stealth Black Panoramic Air Tent',
+      slug: 'kovaair-stealth-black-panoramic-air-tent',
       category: catMap['inflatable-air-tents'],
       price: 840,
       compareAtPrice: 920,
@@ -140,8 +140,8 @@ async function seedSampleCatalog() {
       ],
     },
     {
-      name: 'SPARK AIR Khaki Expedition Air Tent',
-      slug: 'spark-air-khaki-expedition-air-tent',
+      name: 'KovaAir Khaki Expedition Air Tent',
+      slug: 'kovaair-khaki-expedition-air-tent',
       category: catMap['inflatable-air-tents'],
       price: 540,
       compareAtPrice: null,
@@ -165,8 +165,8 @@ async function seedSampleCatalog() {
       ],
     },
     {
-      name: 'SPARK AIR Modular 3-Seater Inflatable Sofa',
-      slug: 'spark-air-modular-3-seater-inflatable-sofa',
+      name: 'KovaAir Modular 3-Seater Inflatable Sofa',
+      slug: 'kovaair-modular-3-seater-inflatable-sofa',
       category: catMap['inflatable-sofas-couches'],
       price: 215,
       compareAtPrice: 250,
@@ -190,8 +190,8 @@ async function seedSampleCatalog() {
       ],
     },
     {
-      name: 'SPARK AIR Ultra-Strong Drop-Stitch Air Mattress',
-      slug: 'spark-air-ultra-strong-drop-stitch-air-mattress',
+      name: 'KovaAir Ultra-Strong Drop-Stitch Air Mattress',
+      slug: 'kovaair-ultra-strong-drop-stitch-air-mattress',
       category: catMap['air-mattresses-beds'],
       price: 165,
       compareAtPrice: 195,
@@ -214,8 +214,8 @@ async function seedSampleCatalog() {
       ],
     },
     {
-      name: 'SPARK AIR 12V Digital High-Pressure Air Pump',
-      slug: 'spark-air-12v-digital-high-pressure-air-pump',
+      name: 'KovaAir 12V Digital High-Pressure Air Pump',
+      slug: 'kovaair-12v-digital-high-pressure-air-pump',
       category: catMap['pumps-accessories'],
       price: 68,
       compareAtPrice: null,
@@ -223,7 +223,7 @@ async function seedSampleCatalog() {
       isFeatured: false,
       inStock: true,
       shortDescription:
-        'Smart auto-stop car 12V electric pump (up to 20 PSI) compatible with all SPARK AIR tents & sofas.',
+        'Smart auto-stop car 12V electric pump (up to 20 PSI) compatible with all KovaAir tents & sofas.',
       description:
         'Set your target PSI on the LCD screen and let the pump handle inflation automatically. Includes 6 universal valve nozzles for tents, sofas, and SUP boards.',
       images: [
@@ -239,7 +239,7 @@ async function seedSampleCatalog() {
     },
   ]);
 
-  return { seeded: true, message: 'Sample SPARK AIR catalog seeded' };
+  return { seeded: true, message: 'Sample KovaAir catalog seeded' };
 }
 
 module.exports = {

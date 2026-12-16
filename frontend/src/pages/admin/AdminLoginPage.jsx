@@ -46,7 +46,7 @@ export default function AdminLoginPage() {
           </div>
           <div>
             <h1 className="font-display text-xl font-extrabold text-forest-900">
-              {settings.brandName || 'SPARK AIR'} Admin
+              {settings.brandName || 'KovaAir'} Admin
             </h1>
             <p className="text-xs text-stone-500">Sign in to manage products, videos &amp; prices</p>
           </div>

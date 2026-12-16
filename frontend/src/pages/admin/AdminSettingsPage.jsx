@@ -136,7 +136,7 @@ export default function AdminSettingsPage() {
               type="text"
               value={form.whatsappNumber || ''}
               onChange={(e) => updateField('whatsappNumber', e.target.value)}
-              placeholder="94787657034"
+              placeholder="94771234567"
               className="mt-1 w-full rounded-xl border border-stone-200 px-3.5 py-2.5 text-sm outline-none focus:border-forest-700"
             />
           </div>
@@ -149,7 +149,7 @@ export default function AdminSettingsPage() {
               type="text"
               value={form.displayPhone || ''}
               onChange={(e) => updateField('displayPhone', e.target.value)}
-              placeholder="078 765 7034"
+              placeholder="077 123 4567"
               className="mt-1 w-full rounded-xl border border-stone-200 px-3.5 py-2.5 text-sm outline-none focus:border-forest-700"
             />
           </div>
@@ -307,7 +307,7 @@ export default function AdminSettingsPage() {
               type="text"
               value={form.bankAccountName || ''}
               onChange={(e) => updateField('bankAccountName', e.target.value)}
-              placeholder="SPARK AIR Outdoor LLC"
+              placeholder="KovaAir Outdoor LLC"
               className="mt-1 w-full rounded-xl border border-stone-200 px-3.5 py-2.5 text-sm outline-none focus:border-forest-700"
             />
           </div>

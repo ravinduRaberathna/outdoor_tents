@@ -1,6 +1,6 @@
-# SPARK AIR — Inflatable Air Tents & Outdoor Living (MERN Stack)
+# KovaAir — Inflatable Air Tents & Outdoor Living (MERN Stack)
 
-Full-stack product catalog & admin panel built with MongoDB Atlas, Express, React (Vite + Tailwind CSS), and Node.js. Designed to run seamlessly on **Vercel** (for client preview) and **VPS** (for production), with **Cloudinary Signed Direct Upload** for product photos and demo videos (Reels) plus direct **WhatsApp** ordering/inquiry (`078 765 7034`).
+Full-stack product catalog & admin panel built with MongoDB Atlas, Express, React (Vite + Tailwind CSS), and Node.js. Designed to run seamlessly on **Vercel** (for client preview) and **VPS** (for production), with **Cloudinary Signed Direct Upload** for product photos and demo videos (Reels) plus direct **WhatsApp** ordering/inquiry (`077 123 4567`).
 
 ## Project Structure
 
@@ -29,7 +29,7 @@ cd backend
 cp .env.example .env
 # Edit .env and add MONGODB_URI, JWT_SECRET, and CLOUDINARY_* keys
 npm install
-npm run seed   # Optional: loads sample SPARK AIR categories & products
+npm run seed   # Optional: loads sample KovaAir categories & products
 npm run dev
 ```
 

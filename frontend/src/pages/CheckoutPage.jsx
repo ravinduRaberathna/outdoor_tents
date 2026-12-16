@@ -79,7 +79,7 @@ export default function CheckoutPage() {
       setError(
         err.response?.data?.message ||
           err.message ||
-          'Could not upload payment slip. You can paste an image URL or choose "Send Slip via WhatsApp".'
+          'Could not upload payment slip. You can paste an image URL or choose "Cash on Delivery".'
       );
     } finally {
       setUploadingSlip(false);
@@ -101,7 +101,7 @@ export default function CheckoutPage() {
     const finalSlipUrl = slip?.url || slipUrlInput.trim();
     if (paymentMethod === 'bank_transfer' && !finalSlipUrl) {
       setError(
-        'Please upload your bank transfer slip photo, or select "Send Slip Later on WhatsApp".'
+        'Please upload your bank transfer slip photo, or select "Cash on Delivery".'
       );
       return;
     }
@@ -360,19 +360,13 @@ export default function CheckoutPage() {
                 2. Payment &amp; Slip Upload
               </h2>
 
-              <div className="mt-4 grid gap-3 sm:grid-cols-3">
+              <div className="mt-4 grid gap-3 sm:grid-cols-2">
                 {[
                   {
                     id: 'bank_transfer',
                     label: 'Bank Transfer',
                     sub: 'Upload slip now',
                     icon: Building2,
-                  },
-                  {
-                    id: 'whatsapp_later',
-                    label: 'Send via WhatsApp',
-                    sub: 'Order now, pay/slip later',
-                    icon: WhatsAppIcon,
                   },
                   {
                     id: 'cod',

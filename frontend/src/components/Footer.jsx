@@ -23,7 +23,7 @@ export default function Footer() {
             </div>
             <div>
               <h3 className="font-display text-xl font-black tracking-wide text-white uppercase">
-                {settings.brandName || 'SPARK AIR'}
+                {settings.brandName || 'KovaAir'}
               </h3>
               <p className="text-xs text-stone-400">{settings.tagline}</p>
             </div>
@@ -38,7 +38,7 @@ export default function Footer() {
             className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#25D366] px-5 py-2.5 text-xs font-extrabold tracking-wider text-white uppercase transition hover:bg-[#1ebe5d]"
           >
             <WhatsAppIcon className="h-4 w-4" variant="mono" />
-            WhatsApp: {settings.displayPhone || '078 765 7034'}
+            WhatsApp: {settings.displayPhone || '077 123 4567'}
           </a>
         </div>
 
@@ -70,7 +70,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-stone-400">
             <li className="flex items-start gap-2.5">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-blaze-500" />
-              <span>{settings.displayPhone || '078 765 7034'}</span>
+              <span>{settings.displayPhone || '077 123 4567'}</span>
             </li>
             {settings.email && (
               <li className="flex items-start gap-2.5">
@@ -91,7 +91,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-stone-400 sm:flex-row sm:px-6 lg:px-8">
           <p>
-            © {new Date().getFullYear()} {settings.brandName || 'SPARK AIR'}. All rights reserved.
+            © {new Date().getFullYear()} {settings.brandName || 'KovaAir'}. All rights reserved.
           </p>
           <Link to="/admin" className="hover:text-white">
             Admin Console

@@ -2,12 +2,12 @@ import { createContext, useContext, useEffect, useState, useCallback } from 'rea
 import api from '../api/client';
 
 const DEFAULT_SETTINGS = {
-  brandName: 'SPARK AIR',
+  brandName: 'KovaAir',
   tagline: 'Premium Inflatable Camping Brand • Luxury Air Tents & Outdoor Living',
   currencySymbol: '$',
-  whatsappNumber: '94787657034',
-  displayPhone: '078 765 7034',
-  email: 'sales@sparkair.com',
+  whatsappNumber: '94771234567',
+  displayPhone: '077 123 4567',
+  email: 'sales@kovaair.com',
   address: 'Worldwide Shipping • Outdoor & Glamping Supply',
   heroTitle: 'Comfort. Strength. Anywhere.',
   heroSubtitle:
@@ -16,12 +16,12 @@ const DEFAULT_SETTINGS = {
     'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1600&q=80',
   heroVideoUrl: '/videos/spark_air_hero.mp4',
   aboutText:
-    'SPARK AIR brings next-generation inflatable air-beam tents and outdoor furniture designed for campers, glamping resorts, and overland adventurers. No tangled metal poles — just pump, lock, and relax.',
+    'KovaAir brings next-generation inflatable air-beam tents and outdoor furniture designed for campers, glamping resorts, and overland adventurers. No tangled metal poles — just pump, lock, and relax.',
   facebookUrl: '',
   instagramUrl: '',
   tiktokUrl: '',
   bankName: 'Wise Business / Chase Bank (USD)',
-  bankAccountName: 'SPARK AIR Outdoor LLC',
+  bankAccountName: 'KovaAir Outdoor LLC',
   bankAccountNumber: '4092817365',
   bankBranch: 'SWIFT: CHASUS33 • Routing: 021000021',
   bankInstructions:

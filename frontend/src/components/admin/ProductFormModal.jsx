@@ -276,7 +276,7 @@ export default function ProductFormModal({
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="e.g., SPARK AIR Villa 6.3 Glamping Air Tent"
+                placeholder="e.g., KovaAir Villa 6.3 Glamping Air Tent"
                 className="mt-1 w-full rounded-xl border border-stone-200 px-3.5 py-2.5 text-sm outline-none focus:border-forest-700"
               />
             </div>

@@ -43,7 +43,7 @@ export default function Navbar() {
             <Tent className="h-5 w-5" />
           </div>
           <span className="font-display text-lg font-black tracking-tight text-espresso-900 uppercase">
-            {settings.brandName || 'SPARK AIR'}
+            {settings.brandName || 'KovaAir'}
           </span>
         </Link>
 

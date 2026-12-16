@@ -78,7 +78,7 @@ export default function AdminDashboardPage() {
             Your catalog is currently empty
           </h2>
           <p className="mt-1 text-sm text-amber-900">
-            Load ready-made sample SPARK AIR categories &amp; products (Air Tents, Air Sofas,
+            Load ready-made sample KovaAir categories &amp; products (Air Tents, Air Sofas,
             Mattresses &amp; Pumps) with one click to preview your storefront right away.
           </p>
           <button
@@ -88,7 +88,7 @@ export default function AdminDashboardPage() {
             className="mt-4 inline-flex items-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-bold text-forest-900 hover:bg-amber-400 disabled:opacity-60"
           >
             <Sparkles className="h-4 w-4" />
-            {seeding ? 'Loading Sample Catalog...' : 'Load Sample SPARK AIR Catalog'}
+            {seeding ? 'Loading Sample Catalog...' : 'Load Sample KovaAir Catalog'}
           </button>
         </div>
       )}

@@ -47,14 +47,14 @@ app.use(express.urlencoded({ extended: true }));
 app.get('/api/health', (req, res) => {
   res.json({
     ok: true,
-    service: 'spark-air-backend',
+    service: 'kovaair-backend',
     environment: process.env.VERCEL ? 'vercel-serverless' : 'node-server',
     dbConfigured: Boolean(process.env.MONGODB_URI),
   });
 });
 
 app.get('/', (req, res) => {
-  res.json({ message: 'SPARK AIR API is running. Visit /api/health for status.' });
+  res.json({ message: 'KovaAir API is running. Visit /api/health for status.' });
 });
 
 // Ensure MongoDB connection before API routes that need DB

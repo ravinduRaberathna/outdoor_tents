@@ -9,7 +9,7 @@ const siteSettingsSchema = new mongoose.Schema(
     },
     brandName: {
       type: String,
-      default: 'SPARK AIR',
+      default: 'KovaAir',
       trim: true,
     },
     tagline: {
@@ -24,17 +24,17 @@ const siteSettingsSchema = new mongoose.Schema(
     },
     whatsappNumber: {
       type: String,
-      default: '94787657034',
+      default: '94771234567',
       trim: true,
     },
     displayPhone: {
       type: String,
-      default: '078 765 7034',
+      default: '077 123 4567',
       trim: true,
     },
     email: {
       type: String,
-      default: 'sales@sparkair.com',
+      default: 'sales@kovaair.com',
       trim: true,
     },
     address: {
@@ -67,7 +67,7 @@ const siteSettingsSchema = new mongoose.Schema(
     aboutText: {
       type: String,
       default:
-        'SPARK AIR brings next-generation inflatable air-beam tents and outdoor furniture designed for campers, glamping resorts, and overland adventurers. No tangled metal poles — just pump, lock, and relax.',
+        'KovaAir brings next-generation inflatable air-beam tents and outdoor furniture designed for campers, glamping resorts, and overland adventurers. No tangled metal poles — just pump, lock, and relax.',
       trim: true,
     },
     facebookUrl: {
@@ -92,7 +92,7 @@ const siteSettingsSchema = new mongoose.Schema(
     },
     bankAccountName: {
       type: String,
-      default: 'SPARK AIR Outdoor LLC',
+      default: 'KovaAir Outdoor LLC',
       trim: true,
     },
     bankAccountNumber: {

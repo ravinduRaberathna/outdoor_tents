@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-script: "Caveat", cursive;
+
+  --color-espresso-950: #1b140e;
+  --color-espresso-900: #2b2118;
+  --color-espresso-800: #3d3023;
+  --color-sand-50: #faf8f3;
+  --color-sand-100: #f4f1ea;
+  --color-sand-200: #e7e1d4;
+  --color-blaze-500: #f26422;
+  --color-blaze-600: #dc5113;
+  --color-lime-brand: #c7ee45;
+  --color-sky-brand: #cde6f9;
+
+  /* Keep forest aliases so Admin pages stay styled cleanly */
+  --color-forest-900: #2b2118;
+  --color-forest-800: #3d3023;
+  --color-forest-700: #52402f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-in {
+  animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-in-delay {
+  animation: heroFadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-in,
+  .animate-hero-in-delay {
+    animation: none;
+  }
+}

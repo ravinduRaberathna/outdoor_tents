@@ -44,7 +44,7 @@ export default function ProductCard({ product }) {
             </span>
           )}
           {!product.inStock && (
-            <span className="rounded-full bg-rose-600 px-2.5 py-0.5 text-[10px] font-bold text-white uppercase">
+            <span className="rounded-full bg-[#D96B43] px-2.5 py-0.5 text-[10px] font-bold text-white uppercase">
               Out of Stock
             </span>
           )}
@@ -74,18 +74,18 @@ export default function ProductCard({ product }) {
       <div className="mt-3 flex flex-1 flex-col px-0.5">
         <Link
           to={`/product/${product.slug || product._id}`}
-          className="line-clamp-1 font-display text-sm font-extrabold tracking-tight text-espresso-900 uppercase transition group-hover:text-blaze-500"
+          className="line-clamp-1 font-display text-sm font-extrabold tracking-tight text-[#1C1F1D] uppercase transition group-hover:text-[#D96B43]"
         >
           {product.name}
         </Link>
 
         <div className="mt-1 flex items-center justify-between gap-2">
           <div className="flex items-baseline gap-2">
-            <span className="text-xs font-bold text-stone-700">
+            <span className="text-xs font-bold text-[#1C1F1D]">
               ({formatPrice(product.price, currency)})
             </span>
             {product.compareAtPrice && product.compareAtPrice > product.price && (
-              <span className="text-[11px] text-stone-400 line-through">
+              <span className="text-[11px] text-[#5C6660] line-through">
                 {formatPrice(product.compareAtPrice, currency)}
               </span>
             )}
@@ -96,7 +96,7 @@ export default function ProductCard({ product }) {
               <button
                 type="button"
                 onClick={() => addToCart(product, 1, true)}
-                className="inline-flex items-center gap-1 rounded-md bg-espresso-900 px-2.5 py-1 text-[10px] font-extrabold tracking-wider text-white uppercase transition hover:bg-blaze-500"
+                className="inline-flex items-center gap-1 rounded-md bg-[#1E3A2F] px-2.5 py-1 text-[10px] font-extrabold tracking-wider text-white uppercase transition hover:bg-[#D96B43]"
               >
                 <ShoppingBag className="h-3 w-3" />
                 Order
@@ -104,7 +104,7 @@ export default function ProductCard({ product }) {
             )}
             <Link
               to={`/product/${product.slug || product._id}`}
-              className="inline-flex items-center gap-0.5 text-[11px] font-bold tracking-wider text-espresso-900 uppercase hover:text-blaze-500"
+              className="inline-flex items-center gap-0.5 text-[11px] font-bold tracking-wider text-[#5C6660] uppercase hover:text-[#D96B43]"
             >
               View
               <ArrowUpRight className="h-3 w-3" />

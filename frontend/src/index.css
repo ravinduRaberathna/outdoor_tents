@@ -5,21 +5,30 @@
   --font-display: "Poppins", system-ui, sans-serif;
   --font-script: "Caveat", cursive;
 
-  --color-espresso-950: #1b140e;
-  --color-espresso-900: #2b2118;
-  --color-espresso-800: #3d3023;
-  --color-sand-50: #faf8f3;
-  --color-sand-100: #f4f1ea;
-  --color-sand-200: #e7e1d4;
-  --color-blaze-500: #f26422;
-  --color-blaze-600: #dc5113;
-  --color-lime-brand: #c7ee45;
-  --color-sky-brand: #cde6f9;
+  /* Deep Pine Green (#1E3A2F) */
+  --color-espresso-950: #142720;
+  --color-espresso-900: #1E3A2F;
+  --color-espresso-800: #294D3E;
+  --color-forest-900: #1E3A2F;
+  --color-forest-800: #294D3E;
+  --color-forest-700: #36614F;
 
-  /* Keep forest aliases so Admin pages stay styled cleanly */
-  --color-forest-900: #2b2118;
-  --color-forest-800: #3d3023;
-  --color-forest-700: #52402f;
+  /* Warm Canvas (#F7F5F0) & Soft Sand (#EAE4D7) */
+  --color-sand-50: #FAF9F6;
+  --color-sand-100: #F7F5F0;
+  --color-sand-200: #EAE4D7;
+
+  /* Burnt Terracotta (#D96B43) */
+  --color-blaze-500: #D96B43;
+  --color-blaze-600: #C25A34;
+
+  /* Charcoal Slate (#1C1F1D) & Moss Grey (#5C6660) */
+  --color-slate-ink: #1C1F1D;
+  --color-moss-500: #5C6660;
+
+  /* Replace promo aliases with Soft Sand & Deep Pine */
+  --color-lime-brand: #EAE4D7;
+  --color-sky-brand: #EAE4D7;
 }
 
 html {

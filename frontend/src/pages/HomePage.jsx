@@ -69,10 +69,10 @@ export default function HomePage() {
 
   return (
     <div className="overflow-x-hidden">
-      {/* 1. HERO SECTION (Full-Width Rounded Video Banner on White) */}
-      <section className="bg-white pt-3 pb-8">
+      {/* 1. HERO SECTION (Full-Width Rounded Video Banner on Warm Canvas) */}
+      <section className="bg-[#F7F5F0] pt-4 pb-8">
         <div className="w-full px-3 sm:px-5 lg:px-6">
-          <div className="relative flex min-h-[450px] w-full flex-col justify-between overflow-hidden rounded-3xl bg-espresso-900 p-7 text-white shadow-lg sm:min-h-[540px] sm:p-12 lg:min-h-[600px] lg:px-16 lg:py-14">
+          <div className="relative flex min-h-[450px] w-full flex-col justify-between overflow-hidden rounded-3xl bg-[#1E3A2F] p-7 text-white shadow-lg sm:min-h-[540px] sm:p-12 lg:min-h-[600px] lg:px-16 lg:py-14">
             {heroVideoSrc ? (
               <video
                 key={heroVideoSrc}
@@ -103,7 +103,7 @@ export default function HomePage() {
                 <div className="mt-6 flex flex-wrap items-center gap-3">
                   <Link
                     to="/products"
-                    className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-2.5 text-xs font-extrabold tracking-wider text-espresso-900 uppercase shadow-sm transition hover:bg-sand-100"
+                    className="inline-flex items-center gap-2 rounded-md bg-[#D96B43] px-5 py-2.5 text-xs font-extrabold tracking-wider text-white uppercase shadow-sm transition hover:bg-[#C25A34]"
                   >
                     Explore All
                     <ArrowUpRight className="h-3.5 w-3.5" />
@@ -231,10 +231,10 @@ export default function HomePage() {
 
             {/* Right Bold Headline */}
             <Reveal direction="left" delay={120} className="lg:col-span-6">
-              <h2 className="font-display text-4xl leading-[0.95] font-black tracking-tight text-espresso-900 uppercase sm:text-5xl">
-                Designed <br />
-                For <span className="text-stone-400">Tough</span> <br />
-                Climates
+              <h2 className="font-display text-4xl leading-[0.95] font-black tracking-tight text-[#1E3A2F] uppercase sm:text-5xl">
+                Built <br />
+                For <span className="text-[#5C6660]/70">Every</span> <br />
+                Weather
               </h2>
               <p className="mt-4 max-w-md text-xs leading-relaxed text-stone-600 sm:text-sm">
                 Reinforced 16cm TPU air columns and waterproof 3000mm+ Oxford canvas withstand
@@ -253,8 +253,8 @@ export default function HomePage() {
           {/* Giant Overlapping Statement */}
           <Reveal direction="scale" delay={100} className="mt-14 select-none">
             <div className="font-display text-5xl leading-[0.88] font-black tracking-tighter uppercase sm:text-7xl lg:text-[7.5rem]">
-              <span className="block text-lime-brand">ELEVATE —</span>
-              <span className="block text-right text-blaze-500">CAMPING</span>
+              <span className="block text-[#1E3A2F]">INFLATE —</span>
+              <span className="block text-right text-[#D96B43]">EXPLORE</span>
             </div>
           </Reveal>
         </div>
@@ -322,23 +322,23 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. DUAL SPLIT PROMO CARDS (Sky Blue + Lime Green like reference!) */}
+      {/* 5. DUAL SPLIT PROMO CARDS (Soft Sand #EAE4D7 & Deep Pine Green #1E3A2F) */}
       <section className="bg-white py-14">
         <div className="mx-auto grid max-w-7xl gap-5 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          {/* Sky Blue Card */}
+          {/* Soft Sand Card */}
           <Reveal direction="right">
-            <div className="relative flex min-h-[260px] items-center justify-between overflow-hidden rounded-2xl bg-sky-brand p-7 transition duration-300 hover:-translate-y-1 hover:shadow-md sm:p-9">
+            <div className="relative flex min-h-[260px] items-center justify-between overflow-hidden rounded-2xl border border-[#5C6660]/20 bg-[#EAE4D7] p-7 transition duration-300 hover:-translate-y-1 hover:shadow-md sm:p-9">
               <div className="relative z-10 max-w-xs">
-                <span className="text-[10px] font-bold tracking-widest text-espresso-900/70 uppercase">
+                <span className="text-[10px] font-bold tracking-widest text-[#5C6660] uppercase">
                   Inflatable Living
                 </span>
-                <span className="ml-2 font-script text-2xl font-bold text-blaze-500">Glamping</span>
-                <h3 className="mt-1 font-display text-2xl leading-tight font-black text-espresso-900 uppercase sm:text-3xl">
+                <span className="ml-2 font-script text-2xl font-bold text-[#D96B43]">Glamping</span>
+                <h3 className="mt-1 font-display text-2xl leading-tight font-black text-[#1E3A2F] uppercase sm:text-3xl">
                   High-End Air Sofas Built For Comfort
                 </h3>
                 <Link
                   to="/products?category=inflatable-sofas-couches"
-                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold tracking-wider text-espresso-900 uppercase hover:text-blaze-500"
+                  className="mt-5 inline-flex items-center gap-1.5 rounded-md bg-[#D96B43] px-4 py-2 text-xs font-extrabold tracking-wider text-white uppercase transition hover:bg-[#C25A34]"
                 >
                   Shop Sofas <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
@@ -351,20 +351,20 @@ export default function HomePage() {
             </div>
           </Reveal>
 
-          {/* Lime Green Card */}
+          {/* Soft Sand Card 2 */}
           <Reveal direction="left" delay={120}>
-            <div className="relative flex min-h-[260px] items-center justify-between overflow-hidden rounded-2xl bg-lime-brand p-7 transition duration-300 hover:-translate-y-1 hover:shadow-md sm:p-9">
+            <div className="relative flex min-h-[260px] items-center justify-between overflow-hidden rounded-2xl border border-[#5C6660]/20 bg-[#EAE4D7] p-7 transition duration-300 hover:-translate-y-1 hover:shadow-md sm:p-9">
               <div className="relative z-10 max-w-xs">
-                <h3 className="font-display text-2xl leading-tight font-black text-espresso-900 uppercase sm:text-3xl">
+                <h3 className="font-display text-2xl leading-tight font-black text-[#1E3A2F] uppercase sm:text-3xl">
                   Air Beds &amp; Pumps
                 </h3>
-                <p className="mt-2 text-xs leading-relaxed text-espresso-900/80">
+                <p className="mt-2 text-xs leading-relaxed text-[#5C6660]">
                   Drop-stitch heavy-duty mattresses and 12V digital pumps for effortless setup
                   anywhere.
                 </p>
                 <Link
                   to="/products?category=pumps-accessories"
-                  className="mt-5 inline-flex items-center gap-1.5 text-xs font-extrabold tracking-wider text-espresso-900 uppercase hover:text-blaze-600"
+                  className="mt-5 inline-flex items-center gap-1.5 rounded-md bg-[#1E3A2F] px-4 py-2 text-xs font-extrabold tracking-wider text-white uppercase transition hover:bg-[#294D3E]"
                 >
                   Shop Gear <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
@@ -428,37 +428,40 @@ export default function HomePage() {
         </section>
       )}
 
-      {/* 7. SCENIC "EXPERIENCE" BANNER (Like Mountain's EXPERIENCE in reference!) */}
-      <section className="relative bg-white pt-14">
-        <Reveal className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-          <span className="font-script text-3xl font-bold text-blaze-500 sm:text-4xl">
+      {/* 7. SCENIC "EXPERIENCE" BANNER (Blends seamlessly into Deep Pine Green Footer) */}
+      <section className="relative overflow-hidden bg-white pt-16">
+        <Reveal className="relative z-20 mx-auto max-w-7xl px-4 pb-2 text-center sm:px-6 lg:px-8">
+          <span className="font-script text-3xl font-bold text-[#D96B43] sm:text-4xl">
             {settings.brandName || 'KovaAir'}&apos;s
           </span>
-          <h2 className="-mt-2 font-display text-5xl leading-none font-black tracking-tight text-stone-200 uppercase select-none sm:text-8xl lg:text-[9rem]">
+          <h2 className="-mt-1 font-display text-5xl leading-[0.9] font-black tracking-tight text-[#1E3A2F]/20 uppercase select-none sm:text-8xl lg:text-[9.5rem]">
             EXPERIENCE
           </h2>
         </Reveal>
 
-        <div className="relative -mt-6 h-72 w-full overflow-hidden sm:-mt-12 sm:h-96">
+        <div className="relative -mt-8 h-80 w-full overflow-hidden sm:-mt-14 sm:h-[430px]">
           <img
             src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=80"
             alt="Mountain camping experience"
             className="h-full w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-espresso-950/85 via-espresso-950/25 to-transparent" />
+          {/* Top mist fade so EXPERIENCE blends cleanly above the peaks */}
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white via-white/60 to-transparent" />
+          {/* Bottom deep pine fade so the photo melts seamlessly into the #1E3A2F Footer */}
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1E3A2F] via-[#1E3A2F]/55 to-transparent" />
 
           <Reveal
             delay={120}
-            className="absolute inset-x-0 bottom-8 mx-auto flex max-w-3xl flex-col items-center px-4 text-center text-white"
+            className="absolute inset-x-0 bottom-10 z-20 mx-auto flex max-w-3xl flex-col items-center px-4 text-center text-white"
           >
-            <p className="text-xs font-medium text-stone-200 sm:text-sm">
+            <p className="text-xs font-medium text-[#F7F5F0] sm:text-sm">
               Ready to order or need pricing &amp; worldwide shipping details?
             </p>
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 rounded-md bg-[#25D366] px-6 py-3 text-xs font-extrabold tracking-wider text-white uppercase shadow-lg transition hover:bg-[#1ebe5d]"
+              className="mt-3.5 inline-flex items-center gap-2 rounded-md bg-[#25D366] px-6 py-3 text-xs font-extrabold tracking-wider text-white uppercase shadow-lg transition hover:bg-[#1ebe5d]"
             >
               <WhatsAppIcon className="h-4 w-4" variant="mono" />
               Chat With Owner on WhatsApp ({settings.displayPhone || '077 123 4567'})

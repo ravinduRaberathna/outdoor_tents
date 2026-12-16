@@ -184,7 +184,7 @@ export default function ProductDetailPage() {
                 </Link>
               )}
               {product.badge && (
-                <span className="rounded-full bg-lime-brand px-3 py-1 text-[11px] font-extrabold text-espresso-900 uppercase">
+                <span className="rounded-full bg-[#EAE4D7] px-3 py-1 text-[11px] font-extrabold text-[#1E3A2F] uppercase">
                   {product.badge}
                 </span>
               )}
@@ -212,7 +212,7 @@ export default function ProductDetailPage() {
                   In Stock — Ready for Dispatch
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1.5 text-rose-600">
+                <span className="inline-flex items-center gap-1.5 text-[#D96B43]">
                   <XCircle className="h-4 w-4" />
                   Out of Stock (Inquire for Pre-order)
                 </span>

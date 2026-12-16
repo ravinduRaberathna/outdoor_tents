@@ -14,7 +14,7 @@ export default function Footer() {
   });
 
   return (
-    <footer className="bg-espresso-950 text-stone-300">
+    <footer className="bg-[#1E3A2F] text-[#EAE4D7]">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4 lg:px-8">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5">
@@ -25,10 +25,10 @@ export default function Footer() {
               <h3 className="font-display text-xl font-black tracking-wide text-white uppercase">
                 {settings.brandName || 'KovaAir'}
               </h3>
-              <p className="text-xs text-stone-400">{settings.tagline}</p>
+              <p className="text-xs text-[#EAE4D7]/70">{settings.tagline}</p>
             </div>
           </div>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-stone-400">
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-[#EAE4D7]/75">
             {settings.aboutText}
           </p>
           <a
@@ -46,7 +46,7 @@ export default function Footer() {
           <h4 className="text-xs font-bold tracking-widest text-white uppercase">Shop Gear</h4>
           <ul className="mt-4 space-y-2.5 text-sm">
             <li>
-              <Link to="/products" className="text-stone-400 transition hover:text-blaze-500">
+              <Link to="/products" className="text-[#EAE4D7]/75 transition hover:text-[#D96B43]">
                 All Products
               </Link>
             </li>
@@ -54,7 +54,7 @@ export default function Footer() {
               <li key={cat._id}>
                 <Link
                   to={`/products?category=${cat.slug}`}
-                  className="text-stone-400 transition hover:text-blaze-500"
+                  className="text-[#EAE4D7]/75 transition hover:text-[#D96B43]"
                 >
                   {cat.name}
                 </Link>
@@ -67,20 +67,20 @@ export default function Footer() {
           <h4 className="text-xs font-bold tracking-widest text-white uppercase">
             Owner Direct Contact
           </h4>
-          <ul className="mt-4 space-y-3 text-sm text-stone-400">
+          <ul className="mt-4 space-y-3 text-sm text-[#EAE4D7]/75">
             <li className="flex items-start gap-2.5">
-              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-blaze-500" />
+              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#D96B43]" />
               <span>{settings.displayPhone || '077 123 4567'}</span>
             </li>
             {settings.email && (
               <li className="flex items-start gap-2.5">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-blaze-500" />
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#D96B43]" />
                 <span>{settings.email}</span>
               </li>
             )}
             {settings.address && (
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blaze-500" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D96B43]" />
                 <span>{settings.address}</span>
               </li>
             )}
@@ -89,7 +89,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-stone-400 sm:flex-row sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-[#EAE4D7]/60 sm:flex-row sm:px-6 lg:px-8">
           <p>
             © {new Date().getFullYear()} {settings.brandName || 'KovaAir'}. All rights reserved.
           </p>
